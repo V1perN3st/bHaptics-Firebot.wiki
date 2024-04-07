@@ -17,13 +17,19 @@ Please note, there is no built in Delay. If you send 2 submits in the same Effec
 
 ### No Modification:
 ![image](https://github.com/V1perN3st/bHaptics-Firebot/assets/97814198/32680b94-5a0f-4d9b-baec-c2ece147a9ca)
+
 ### Scale Modification:
 Intensity refers to how intense the motors vibrate based on the TACT setting. This can only be set from 0.2 to 5 and is a multiplier of the TACT setting.
+
 Duration refers to how long the motors vibrate based on the TACT Settings. This can only be set from 0.2 to 5 and is a multiplier of the TACT setting.
+
 ![image](https://github.com/V1perN3st/bHaptics-Firebot/assets/97814198/171bda5d-851f-4ff5-a354-0bbbcba1910b)
+
 ### Rotate Modification:
 Offset Angle X is referring to the X Axis (left to right) of the Vest. This can be 0 to 365 and plays the TACT with that X Offset (so 180 would play the effect on your back when it was normally played on the front).
+
 Offset Y is referring to the Y Axis (up and down) of the Vest. This can be -0.5 to 0.5 (negative being down and positive being up).
+
 ![image](https://github.com/V1perN3st/bHaptics-Firebot/assets/97814198/b559f3dc-2430-40e6-ac1a-b262b22ab378)
 
 ## bHaptics Stop a Registered Key
