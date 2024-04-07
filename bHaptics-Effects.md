@@ -35,7 +35,7 @@ Offset Y is referring to the Y Axis (up and down) of the Vest. This can be -0.5 
 ## bHaptics Stop a Registered Key
 This will stop a specific key if it is currently Active. If it is not Active, this effect will do nothing. Keys must be registered and bHaptics Player running to setup.
 
-## Image:
+## Image: 
 ![image](https://github.com/V1perN3st/bHaptics-Firebot/assets/97814198/8be78b88-4917-4de4-969b-b70345c75f9d)
 
 ## bHaptics Stop All Active Keys
